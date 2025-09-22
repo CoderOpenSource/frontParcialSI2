@@ -1,0 +1,33 @@
+export type View =
+    | "resumen"
+    | "ventas"
+    | "pagos"
+    | "embarque"
+    | "tardios"
+    | "taquilla"
+    | "rutas"      // ✅ mantenemos esta en español
+    | "usuarios"
+    | "bitacora"
+    | "oficinas"
+    | "buses"
+    | "crews"
+    | "salidas"    // ✅ Departures
+    | "licenses"
+    | "pasajeros"
+    | "recibos"
+    | "roles"
+    | "reportes"
+    | "ia-forecast"
+    // 👇 nuevas (estructura)
+    | "bloques"
+    | "pisos"
+    | "unidades"
+    | "unidad-fotos"
+    | "usuario-unidad"
+    | "avisos"
+    | "fin-config"
+    | "fin-cuotas"
+    | "fin-pagos"
+    | "fin-reportes"
+    | "fin-multas"
+    | "reportes-kpis";
